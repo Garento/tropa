@@ -1,0 +1,160 @@
+body {
+    background-color: rgb(22, 22, 22);
+    animation: fadeSlide 0.8s ease;
+}
+
+.section {
+    position: relative;
+    display: flex;
+    flex-direction: column;   /* sunod-sunod pababa */
+    align-items: center;      /* i-center lahat horizontally */
+    justify-content: center;  /* optional: i-center vertically kung may fixed height */
+}
+
+.name {
+    position: relative;
+    top: 450px; 
+    text-align: center;
+    font-size: 50px;
+    color: white;
+}
+
+.jm {
+    position: relative;
+    height: 280px;
+    width: 280px;
+    top: 60px;
+    left: 50%;
+    transform: translate(-50%);
+    justify-content: center;
+    align-items: center;
+    border: 3px solid white;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.posts {
+    margin-top: 400px;
+    font-size: 40px;
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+
+.lines {
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    align-items: center;       /* center vertically kung may height */
+    gap: 100px;
+    color: white;
+    font-size: 70px;
+    list-style: none;
+    margin: 20px 0;            /* 20px top & bottom, 0 left & right */
+    padding: 0;                /* alisin default padding ng ul */
+}
+
+.images {
+    margin-top: 25px;         /* spacing mula sa lines */
+    display: flex;
+    gap: 25px;
+    justify-content: center;  /* i-center ang mga child images */
+    align-items: center;
+    border: none;
+}
+
+.images img {
+    height: 300px;
+    width: 300px;
+    transition: 0.8s ease;
+}
+
+.images img:hover {
+    display: flex;
+    justify-content: center; 
+    border: none;
+    border: 1px solid white;
+    border-radius: 120px;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.memberslink {
+    position: fixed;        /* laging nakadikit sa viewport */
+    top: 50px;                 /* nasa pinakataas */
+    left: 50px;                /* nasa pinakakaliwa */
+    font-size: 30px;        /* tamang property */
+    color: white;
+    border-bottom: 2px solid white;
+    padding: 6px 10px;      /* dagdag spacing para di dikit sa border */
+    text-decoration: none;  /* alisin default underline ng <a> */
+}
+
+.images .one {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .two {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .three {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .four {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .five {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .six {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .seven {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .eight {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .nine {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .ten {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .eleven {
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.images .twelve {
+    border: 1px solid white;
+    border-radius: 20px;
+}

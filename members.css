@@ -1,0 +1,67 @@
+body {
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+}
+
+.members {
+    position: fixed;
+    top: 50px;
+    left: 50%;
+    width: 1000px;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 50px;
+    text-align: center;
+    text-shadow: 0 0 7px lightblue;
+} 
+
+/* Para sa row ng images */
+.pics {
+    display: flex;              /* flexbox layout */
+    justify-content: center;    /* center horizontally */
+    gap: 30px;                  /* spacing sa pagitan ng images */
+    margin-top: 160px;          /* distansya mula sa title */
+    list-style: none;           /* alisin default bullet ng <li> */
+    padding: 0;
+    animation: fadeSlide 1s ease;
+}
+
+.pic {
+    display: flex;              /* flexbox layout */
+    justify-content: center;    /* center horizontally */
+    gap: 30px;                  /* spacing sa pagitan ng images */
+    margin-top: 7ch;          /* distansya mula sa title */
+    list-style: none;           /* alisin default bullet ng <li> */
+    padding: 0;
+    animation: fadeSlide 1s ease;
+}
+
+.pics img, .pic img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;         /* circular images */
+    transition: 0.3s;
+    border: 3px solid transparent;
+}
+
+.pics img:hover, .pic img:hover {
+    transform: scale(1.1);      /* zoom effect kapag hover */
+    border-color: lightblue;
+}
+
+.jm {
+    object-fit: cover;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
